@@ -32,7 +32,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 19 | 1073 | cmac.c |  |  |  | 
 20 | 1073 | aria.c |  |  |  | 
 21 | 1067 | x509.c |  |  |  | 
-22 | 1058 | des.c |  |  |  | 
+22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
 23 | 1057 | pk_wrap.c |  |  |  | 
 24 | 1015 | gcm.c |  |  |  | 
 25 | 1002 | ecdsa.c |  |  |  | 
@@ -55,7 +55,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 42 | 620 | hmac_drbg.c |  |  |  | 
 43 | 581 | sha256.c |  |  |  | 
 44 | 568 | sha1.c |  |  |  | 
-45 | 568 | chacha20.c |  |  |  | 
+45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
 46 | 557 | poly1305.c |  |  |  | 
 47 | 554 | ripemd160.c |  |  |  | 
 48 | 547 | ccm.c |  |  |  | 
@@ -82,7 +82,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 69 | 347 | ssl_cache.c |  |  |  | 
 70 | 341 | x509write_csr.c |  |  |  | 
 71 | 309 | psa_crypto_slot_management.c |  |  |  | 
-72 | 287 | base64.c |  |  |  | 
+72 | 287 | base64.c | Common | Provides Base64 encoding/decoding of data. Will be used to serialize keys and certificate data. | shashankatgit | 
 73 | 276 | entropy_poll.c |  |  |  | 
 74 | 271 | xtea.c |  |  |  | 
 75 | 259 | psa_its_file.c |  |  |  | 
