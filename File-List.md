@@ -18,7 +18,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 5 | 4285 | ssl_cli.c |  |  |  | 
 6 | 3502 | ecp.c |  |  |  | 
 7 | 3399 | x509_crt.c |  |  |  | 
-8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java. Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
+8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
 9 | 2759 | rsa.c |  |  |  | 
 10 | 2406 | cipher_wrap.c |  |  |  | 
 11 | 2367 | ssl_ciphersuites.c |  |  |  | 
