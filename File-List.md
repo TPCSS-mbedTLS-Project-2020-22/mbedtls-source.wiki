@@ -1,5 +1,14 @@
 **File List and per file remarks**
 
+### Module Names 
+1. SSL/TLS communication (SSL/TLS)
+2. TCP/IP communication (TCP/IP)
+3. Hashing (Hash)
+4. Random number generation (RNG)
+5. Symmetric cipher (Cipher)
+6. Public Key cryptography (PK)
+7. X.509 public key infrastructure (X.509)
+
 S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | 
 -----|---------------| --------- | ----------------| ------- |------------------------|
 1 | 7579 | ssl_tls.c |  |  |  | 
@@ -60,7 +69,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 56 | 481 | asn1parse.c |  |  |  | 
 57 | 480 | asn1write.c |  |  |  | 
 58 | 479 | md4.c |  |  |  | 
-59 | 464 | aesni.c |  |  |  | 
+59 | 464 | aesni.c | Cipher - Optional| For hardware acceleration of AES (Symm Enc) on Intel processors. This seems to be an optional functionality | shashankatgit | 
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c |  |  |  | 
 62 | 414 | pkcs5.c |  |  |  | 
