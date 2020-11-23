@@ -61,7 +61,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 57 | 480 | asn1write.c |  |  |  | 
 58 | 479 | md4.c |  |  |  | 
 59 | 464 | aesni.c |  |  |  | 
-60 | 433 | debug.c |  |  |  | 
+60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c |  |  |  | 
 62 | 414 | pkcs5.c |  |  |  | 
 63 | 408 | ssl_ticket.c |  |  |  | 
