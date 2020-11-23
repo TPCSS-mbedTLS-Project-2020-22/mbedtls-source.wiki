@@ -1,6 +1,6 @@
 **File List and per file remarks**
 
-S No |#Lines of Code | File Name | Module/Category | Remarks | Remarks By (github id) | 
+S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | 
 -----|---------------| --------- | ----------------| ------- |------------------------|
 1 | 7579 | ssl_tls.c |  |  |  | 
 2 | 6177 | psa_crypto.c |  |  |  | 
