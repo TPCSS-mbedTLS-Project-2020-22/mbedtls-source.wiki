@@ -86,3 +86,14 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 82 | 164 | padlock.c |  |  |  | 
 83 | 133 | platform_util.c |  |  |  | 
 84 | 44 | version.c |  |  |  | 
+84 | 44 | version.c |  |  |  | 
+85 | 388 | psa_crypto_storage.h |  |  |  | 
+86 | 188 | psa_crypto_se.h |  |  |  | 
+87 | 164 | psa_crypto_core.h |  |  |  | 
+88 | 145 | psa_crypto_its.h |  |  |  | 
+89 | 126 | psa_crypto_slot_management.h |  |  |  | 
+90 | 100 | ssl_invasive.h |  |  |  | 
+91 | 77 | psa_crypto_invasive.h |  |  |  | 
+92 | 53 | common.h |  |  |  | 
+93 | 39 | psa_crypto_service_integration.h |  |  |  | 
+
