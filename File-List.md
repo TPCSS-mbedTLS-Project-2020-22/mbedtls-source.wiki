@@ -44,7 +44,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 31 | 767 | oid.c |  |  |  | 
 32 | 750 | nist_kw.c |  |  |  | 
 33 | 744 | memory_buffer_alloc.c |  |  |  | 
-34 | 735 | dhm.c |  |  |  | 
+34 | 735 | dhm.c | Protocol - Key Exchange  | Key exchange is done while initiating a secure session. may need bignum support | alvg | 
 35 | 729 | ecdh.c |  |  |  | 
 36 | 724 | entropy.c |  |  |  | 
 37 | 690 | blowfish.c |  |  |  | 
