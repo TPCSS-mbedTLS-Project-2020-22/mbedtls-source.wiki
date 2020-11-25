@@ -19,28 +19,28 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 6 | 3502 | ecp.c |  |  |  | 
 7 | 3399 | x509_crt.c |  |  |  | 
 8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
-9 | 2759 | rsa.c |  |  |  | 
+9 | 2759 | rsa.c | Cipher | This file provides an API for the RSA public-key cryptosystem. | [pvimal816](http://github.com/pvimal816)  | 
 10 | 2406 | cipher_wrap.c |  |  |  | 
 11 | 2367 | ssl_ciphersuites.c |  |  |  | 
-12 | 2228 | aes.c |  |  |  | 
-13 | 1746 | certs.c |  |  |  | 
+12 | 2228 | aes.c | Cipher | This file contains AES definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
+13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
 14 | 1533 | pkparse.c |  |  |  | 
-15 | 1519 | cipher.c |  |  |  | 
+15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
 16 | 1484 | ecp_curves.c |  |  |  | 
 17 | 1135 | ecjpake.c |  |  |  | 
 18 | 1108 | camellia.c |  |  |  | 
 19 | 1073 | cmac.c |  |  |  | 
 20 | 1073 | aria.c |  |  |  | 
-21 | 1067 | x509.c |  |  |  | 
+21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
 22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
 23 | 1057 | pk_wrap.c |  |  |  | 
 24 | 1015 | gcm.c |  |  |  | 
-25 | 1002 | ecdsa.c |  |  |  | 
+25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 26 | 978 | error.c |  |  |  | 
-27 | 890 | md.c |  |  |  | 
+27 | 890 | md.c | Hashing | This file contains the generic message-digest wrapper | [pvimal816](http://github.com/pvimal816)  | 
 28 | 848 | version_features.c |  |  |  | 
 29 | 810 | ctr_drbg.c | RNG | Contains functions for generating random numbers interacts with AES sub module | [ashishkankal](http://github.com/ashishkankal) | 
-30 | 768 | x509_crl.c |  |  |  | 
+30 | 768 | x509_crl.c | X.509 | X.509 certificate revocation list parsing | [pvimal816](http://github.com/pvimal816)  | 
 31 | 767 | oid.c |  |  |  | 
 32 | 750 | nist_kw.c |  |  |  | 
 33 | 744 | memory_buffer_alloc.c |  |  |  | 
