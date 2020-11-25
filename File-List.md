@@ -58,7 +58,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
 46 | 557 | poly1305.c |  |  |  | 
 47 | 554 | ripemd160.c |  |  |  | 
-48 | 547 | ccm.c |  |  |  | 
+48 | 547 | ccm.c | Cipher | Recommendation for Block Cipher modes of Operation for a symmetric key key block cipher algorithm, used to provide assurance of the confidentiality and the authenticity of computer data bby combining the techniques of the __Counter__ (CTR) mode and the Cipher Block Chaining-Message Authentication Code(CMC-MAC)algorithm | [Showkat](https://github.com/quarkgluons) | 
 49 | 544 | x509write_crt.c |  |  |  | 
 50 | 538 | chachapoly.c |  |  |  | 
 51 | 530 | timing.c |  |  |  | 
