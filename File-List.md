@@ -50,7 +50,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 37 | 690 | blowfish.c | Cipher | Blowfish is a symmetric-key cipher algorithm used for encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 38 | 680 | net_sockets.c |  |  |  | 
 39 | 674 | sha512.c |  |  |  | 
-40 | 635 | pk.c |  |  |  | 
+40 | 635 | pk.c | X.509 | Contains function related to public key, operations it can perform, verification of signature, encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 41 | 623 | pkwrite.c |  |  |  | 
 42 | 620 | hmac_drbg.c |  |  |  | 
 43 | 581 | sha256.c |  |  |  | 
