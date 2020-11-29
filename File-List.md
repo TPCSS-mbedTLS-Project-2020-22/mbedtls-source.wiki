@@ -36,7 +36,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 23 | 1057 | pk_wrap.c |  |  |  | 
 24 | 1015 | gcm.c | Encryption/Decryption |This file contains implementation of Galois counter mode(GCM) of operation. There are functions written to perform authenticated encryption and authenticated decryption.| devarajuvinoda | 
 25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
-26 | 978 | error.c |  |  |  | 
+26 | 978 | error.c | Common | Contains all the error strings, and a switch statement which throws the error based on an error code | [ashishkankal](http://github.com/ashishkankal) | 
 27 | 890 | md.c | Hashing | This file contains the generic message-digest wrapper | [pvimal816](http://github.com/pvimal816)  | 
 28 | 848 | version_features.c | Common/Internal Use(Optional) | Checks if a feature is enabled for a particular feature | [ashishkankal](http://github.com/ashishkankal)  | 
 29 | 810 | ctr_drbg.c | RNG | Contains functions for generating random numbers interacts with AES sub module | [ashishkankal](http://github.com/ashishkankal) | 
