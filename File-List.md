@@ -83,7 +83,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 70 | 341 | x509write_csr.c |  |  |  | 
 71 | 309 | psa_crypto_slot_management.c |  |  |  | 
 72 | 287 | base64.c | Common | Provides Base64 encoding/decoding of data. Will be used to serialize keys and certificate data. | shashankatgit | 
-73 | 276 | entropy_poll.c |  |  |  | 
+73 | 276 | entropy_poll.c | RNG - Optional | Contains custom entropy polling functions | [ashishkankal](http://github.com/ashishkankal) | 
 74 | 271 | xtea.c |  |  |  | 
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
