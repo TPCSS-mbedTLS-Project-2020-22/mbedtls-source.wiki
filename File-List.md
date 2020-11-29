@@ -94,8 +94,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
 83 | 133 | platform_util.c |  |  |  | 
-84 | 44 | version.c |  |  |  | 
-84 | 44 | version.c |  |  |  | 
+84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
 85 | 388 | psa_crypto_storage.h |  |  |  | 
 86 | 188 | psa_crypto_se.h |  |  |  | 
 87 | 164 | psa_crypto_core.h |  |  |  | 
