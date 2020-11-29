@@ -34,7 +34,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
 22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
 23 | 1057 | pk_wrap.c |  |  |  | 
-24 | 1015 | gcm.c |  |  |  | 
+24 | 1015 | gcm.c | Encryption/Decryption |This file contains implementation of Galois counter mode(GCM) of operation. There are functions written to perform authenticated encryption and authenticated decryption.| devarajuvinoda | 
 25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 26 | 978 | error.c |  |  |  | 
 27 | 890 | md.c | Hashing | This file contains the generic message-digest wrapper | [pvimal816](http://github.com/pvimal816)  | 
