@@ -42,7 +42,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 29 | 810 | ctr_drbg.c | RNG | Contains functions for generating random numbers interacts with AES sub module | [ashishkankal](http://github.com/ashishkankal) | 
 30 | 768 | x509_crl.c | X.509 | X.509 certificate revocation list parsing | [pvimal816](http://github.com/pvimal816)  | 
 31 | 767 | oid.c |  |  |  | 
-32 | 750 | nist_kw.c |  |  |  | 
+32 | 750 | nist_kw.c | Cipher | Key wrapping encryption algorithm | [ashishkankal](http://github.com/ashishkankal) | 
 33 | 744 | memory_buffer_alloc.c |  |  |  | 
 34 | 735 | dhm.c | Protocol - Key Exchange  | Key exchange is done while initiating a secure session. may need bignum support | alvg | 
 35 | 729 | ecdh.c |  |  |  | 
