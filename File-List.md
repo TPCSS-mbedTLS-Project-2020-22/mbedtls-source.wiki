@@ -45,7 +45,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 32 | 750 | nist_kw.c | Cipher | Key wrapping encryption algorithm | [ashishkankal](http://github.com/ashishkankal) | 
 33 | 744 | memory_buffer_alloc.c |  |  |  | 
 34 | 735 | dhm.c | Protocol - Key Exchange  | Key exchange is done while initiating a secure session. may need bignum support | alvg | 
-35 | 729 | ecdh.c |  |  |  | 
+35 | 729 | ecdh.c | SSL | Elliptic curve Diffie-Hellman key agreement protocol, contains functions related to key manipulation | [ashishkankal](http://github.com/ashishkankal) | 
 36 | 724 | entropy.c | RNG | Entropy is the used as a measure of randomness. There can be multiple sources of the entropy, entropy collector combines them all into one. This file contains functions related to that. | [ashishkankal](http://github.com/ashishkankal) | 
 37 | 690 | blowfish.c | Cipher | Blowfish is a symmetric-key cipher algorithm used for encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 38 | 680 | net_sockets.c |  |  |  | 
