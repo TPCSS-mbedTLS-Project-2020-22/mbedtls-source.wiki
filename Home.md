@@ -7,3 +7,4 @@
 
 ### General Links
 1. [Refactor vs Port vs Rewrite](https://dev.to/winstonpuckett/refactor-vs-port-vs-rewrite-4364)
+2. [Guide to Porting C/C++ to Rust](https://locka99.gitbooks.io/a-guide-to-porting-c-to-rust)
