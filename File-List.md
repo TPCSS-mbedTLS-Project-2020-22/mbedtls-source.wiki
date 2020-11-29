@@ -38,7 +38,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 26 | 978 | error.c |  |  |  | 
 27 | 890 | md.c | Hashing | This file contains the generic message-digest wrapper | [pvimal816](http://github.com/pvimal816)  | 
-28 | 848 | version_features.c |  |  |  | 
+28 | 848 | version_features.c | Common/Internal Use(Optional) | Checks if a feature is enabled for a particular feature | [ashishkankal](http://github.com/ashishkankal)  | 
 29 | 810 | ctr_drbg.c | RNG | Contains functions for generating random numbers interacts with AES sub module | [ashishkankal](http://github.com/ashishkankal) | 
 30 | 768 | x509_crl.c | X.509 | X.509 certificate revocation list parsing | [pvimal816](http://github.com/pvimal816)  | 
 31 | 767 | oid.c |  |  |  | 
