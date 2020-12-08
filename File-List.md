@@ -16,7 +16,6 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 3 | 5946 | ssl_msg.c |  |  |  | 
 4 | 4573 | ssl_srv.c |  |  |  | 
 5 | 4285 | ssl_cli.c | SSL/TLS | Provides SSL/TLS Client functionalities. Provides functions to connect to an SSL server (write requests ) and parse the SSL responses from server. Not in documentation. Had to read from config.h | shashankatgit | - |
-
 6 | 3502 | ecp.c | Public Key | Elliptic-curve cryptography is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file provides an API for Elliptic Curves over GF(P) (ECP). | amanc | 
 7 | 3399 | x509_crt.c |X.509 public key infrastructure (X.509)|Implements X.509 certificates parsing and verification | gaurishg | 
 8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
