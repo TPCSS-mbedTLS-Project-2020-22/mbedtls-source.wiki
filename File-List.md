@@ -76,7 +76,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 63 | 408 | ssl_ticket.c |  |  |  | 
 64 | 386 | platform.c |  |  |  | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
-66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg]| 
+66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg](https://github.com/gaurighg)| 
 67 | 360 | pkcs12.c |  |  |  | 
 68 | 358 | md2.c |  |  |  | 
 69 | 347 | ssl_cache.c |  |  |  | 
