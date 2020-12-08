@@ -87,7 +87,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
-77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards. Implements functions of pkcs#11 | tanmaysule  | 
+77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c |  |  |  | 
 79 | 195 | arc4.c |  |  |  | 
 80 | 189 | hkdf.c |  |  |  | 
