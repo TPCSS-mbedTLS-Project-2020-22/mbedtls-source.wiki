@@ -78,7 +78,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |  |  |  | 
 67 | 360 | pkcs12.c |  |  |  | 
-68 | 358 | md2.c | Hashing | Implements the [MD2](https://en.wikipedia.org/wiki/MD2_(hash_function)) hash function | goxul | 
+68 | 358 | md2.c |  |  |  | 
 69 | 347 | ssl_cache.c |  |  |  | 
 70 | 341 | x509write_csr.c |  |  |  | 
 71 | 309 | psa_crypto_slot_management.c |  |  |  | 
@@ -87,7 +87,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
-77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
+77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions and defines an API to communicate with cryptographic security tokens | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
 79 | 195 | arc4.c |  |  |  | 
 80 | 189 | hkdf.c |  |  |  | 
