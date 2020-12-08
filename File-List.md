@@ -28,7 +28,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
 16 | 1484 | ecp_curves.c |  |  |  | 
 17 | 1135 | ecjpake.c |  |  |  | 
-18 | 1108 | camellia.c |  |  |  | 
+18 | 1108 | camellia.c | Cipher | Implements [Camellia](https://en.wikipedia.org/wiki/Camellia_(cipher)) block cipher | goxul | 
 19 | 1073 | cmac.c |  |  |  | 
 20 | 1073 | aria.c | Cipher | Implements the [ARIA block cipher](https://en.wikipedia.org/wiki/ARIA_(cipher)) | goxul | 
 21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
