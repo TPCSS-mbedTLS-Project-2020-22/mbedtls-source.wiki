@@ -14,7 +14,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 1 | 7579 | ssl_tls.c |  |  |  | 
 2 | 6177 | psa_crypto.c |  |  |  | 
 3 | 5946 | ssl_msg.c | SSL/TLS | This file contains generic SSL/TLS messaging layer functions (record layer + retransmission state machine). | amanc | 
-4 | 4573 | ssl_srv.c |  |  |  | 
+4 | 4573 | ssl_srv.c | SSl/TLS | This file contains SSLv3/TLSv1 server-side functions. | amanc | 
 5 | 4285 | ssl_cli.c | SSL/TLS | Provides SSL/TLS Client functionalities. Provides functions to connect to an SSL server (write requests ) and parse the SSL responses from server. Not in documentation. Had to read from config.h | shashankatgit | - |
 6 | 3502 | ecp.c | Public Key | Elliptic-curve cryptography is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file provides an API for Elliptic Curves over GF(P) (ECP). | amanc | 
 7 | 3399 | x509_crt.c |X.509 public key infrastructure (X.509)|Implements X.509 certificates parsing and verification | gaurishg | 
