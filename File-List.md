@@ -57,7 +57,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 44 | 568 | sha1.c | Hashing | Contains implementation of [SHA-1](https://en.wikipedia.org/wiki/SHA-1) | goxul | 
 45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
 46 | 557 | poly1305.c |  |  |  | 
-47 | 554 | ripemd160.c |  |  |  | 
+47 | 554 | ripemd160.c | Hashing | Contains implementation of [RIPEMD](https://en.wikipedia.org/wiki/RIPEMD) family of hash functions - in particular RIPEMD-160 | goxul | 
 48 | 547 | ccm.c | Cipher | Recommendation for Block Cipher modes of Operation for a symmetric key key block cipher algorithm, used to provide assurance of the confidentiality and the authenticity of computer data bby combining the techniques of the __Counter__ (CTR) mode and the Cipher Block Chaining-Message Authentication Code(CMC-MAC)algorithm | [Showkat](https://github.com/quarkgluons) | 
 49 | 544 | x509write_crt.c |  |  |  | 
 50 | 538 | chachapoly.c | Cipher | Chachapoly is an algorithm for Authenticated Encryption with Associated Data (AEAD) that can be used to encrypt and authenticate data. Seems to be a very specialized algo implementation file. | shashankatgit | [Link](https://tls.mbed.org/api/chachapoly_8h.html#details)| 
@@ -89,7 +89,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 76 | 249 | ssl_cookie.c |  |  |  | 
 77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
-79 | 195 | arc4.c |  |  |  | 
+79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
 80 | 189 | hkdf.c |  |  |  | 
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
