@@ -16,7 +16,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 3 | 5946 | ssl_msg.c |  |  |  | 
 4 | 4573 | ssl_srv.c |  |  |  | 
 5 | 4285 | ssl_cli.c |  |  |  | 
-6 | 3502 | ecp.c | Public Key | Elliptic-curve cryptography is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file provides an API for Elliptic Curves over GF(P). | amanc  | 
+6 | 3502 | ecp.c |  |  |  | 
 7 | 3399 | x509_crt.c |  |  |  | 
 8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
 9 | 2759 | rsa.c | Cipher | This file provides an API for the RSA public-key cryptosystem. | [pvimal816](http://github.com/pvimal816)  | 
@@ -73,8 +73,8 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c |  |  |  | 
 62 | 414 | pkcs5.c | Public Key | PKCS#5 functions. PKCS #5 is the Password-Based Cryptography Specification. (pkcs5 pbkdf2 hmac) | [tanmaysule](https://github.com/tanmaysule) | 
-63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari](https://github.com/Darshikatiwari) | 
-64 | 386 | platform.c |  |  |  | 
+63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari] | 
+64 | 386 | platform.c | Common | Contains the definitions and functions of the Mbed TLS platform abstraction layer,removes the need for the library to directly link to standard C library functions or operating system services, making the library easier to port and embed [More-details](https://tls.mbed.org/api/platform_8h.html#details) | [tanmaysule](https://github.com/tanmaysule) | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg](https://github.com/gaurighg)| 
 67 | 360 | pkcs12.c |  |  |  | 
