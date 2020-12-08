@@ -33,7 +33,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 20 | 1073 | aria.c | Cipher | Implements the [ARIA block cipher](https://en.wikipedia.org/wiki/ARIA_(cipher)) | goxul | 
 21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
 22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
-23 | 1057 | pk_wrap.c |  |  |  | 
+23 | 1057 | pk_wrap.c | Public Key | Public Key abstraction layer: wrapper functions. Contains functions used by RSA/Elliptic Curve key-pair etc | [tanmaysule](https://github.com/tanmaysule) | 
 24 | 1015 | gcm.c | Encryption/Decryption |This file contains implementation of Galois counter mode(GCM) of operation. There are functions written to perform authenticated encryption and authenticated decryption.| devarajuvinoda | 
 25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 26 | 978 | error.c | Common | Contains all the error strings, and a switch statement which throws the error based on an error code | [ashishkankal](http://github.com/ashishkankal) | 
