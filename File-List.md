@@ -63,7 +63,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 50 | 538 | chachapoly.c |  |  |  | 
 51 | 530 | timing.c |  |  |  | 
 52 | 509 | psa_crypto_storage.c |  |  |  | 
-53 | 493 | md5.c |  |  |  | 
+53 | 493 | md5.c | Hashing | Implements [MD5](https://en.wikipedia.org/wiki/MD5) hash function| goxul | 
 54 | 486 | rsa_internal.c |  |  |  | 
 55 | 485 | pem.c |  |  |  | 
 56 | 481 | asn1parse.c |  |  |  | 
