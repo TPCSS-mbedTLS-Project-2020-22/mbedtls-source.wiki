@@ -9,8 +9,8 @@
 6. Public Key cryptography (PK)
 7. X.509 public key infrastructure (X.509)
 
-S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | 
------|---------------| --------- | ----------------| ------- |------------------------|
+S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | Dependency Graph |
+-----|---------------| --------- | ----------------| ------- |------------------------|-----|
 1 | 7579 | ssl_tls.c |  |  |  | 
 2 | 6177 | psa_crypto.c |  |  |  | 
 3 | 5946 | ssl_msg.c |  |  |  | 
