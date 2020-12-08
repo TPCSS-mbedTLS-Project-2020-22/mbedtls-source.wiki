@@ -17,7 +17,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 4 | 4573 | ssl_srv.c |  |  |  | 
 5 | 4285 | ssl_cli.c |  |  |  | 
 6 | 3502 | ecp.c |  |  |  | 
-7 | 3399 | x509_crt.c |  |  |  | 
+7 | 3399 | x509_crt.c |X.509 public key infrastructure (X.509)|Implements X.509 certificates parsing and verification | gaurishg | 
 8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
 9 | 2759 | rsa.c | Cipher | This file provides an API for the RSA public-key cryptosystem. | [pvimal816](http://github.com/pvimal816)  | 
 10 | 2406 | cipher_wrap.c |  |  |  | 
