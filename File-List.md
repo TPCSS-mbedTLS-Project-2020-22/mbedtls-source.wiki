@@ -60,7 +60,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 47 | 554 | ripemd160.c |  |  |  | 
 48 | 547 | ccm.c | Cipher | Recommendation for Block Cipher modes of Operation for a symmetric key key block cipher algorithm, used to provide assurance of the confidentiality and the authenticity of computer data bby combining the techniques of the __Counter__ (CTR) mode and the Cipher Block Chaining-Message Authentication Code(CMC-MAC)algorithm | [Showkat](https://github.com/quarkgluons) | 
 49 | 544 | x509write_crt.c |  |  |  | 
-50 | 538 | chachapoly.c |  |  |  | 
+50 | 538 | chachapoly.c | --under processing-- | --- | shashankatgit | 
 51 | 530 | timing.c |  |  |  | 
 52 | 509 | psa_crypto_storage.c |  |  |  | 
 53 | 493 | md5.c | Hashing | Implements [MD5](https://en.wikipedia.org/wiki/MD5) hash function| goxul | 
