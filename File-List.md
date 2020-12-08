@@ -73,7 +73,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c | X.509 public key infrastructure (X.509)|X.509 Certificate Signing Request (CSR) parsing | [gaurishg](https://github.com/gaurishg) | 
 62 | 414 | pkcs5.c | Public Key | PKCS#5 functions. PKCS #5 is the Password-Based Cryptography Specification. (pkcs5 pbkdf2 hmac) | [tanmaysule](https://github.com/tanmaysule) | 
-63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari] | 
+63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari](https://github.com/Darshikatiwari) | 
 64 | 386 | platform.c | Common | Contains the definitions and functions of the Mbed TLS platform abstraction layer; the layer removes the need for the library to directly link to standard C library functions or operating system services, making the library easier to port and embed [More-details](https://tls.mbed.org/api/platform_8h.html#details) | [tanmaysule](https://github.com/tanmaysule) | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg](https://github.com/gaurighg)| 
