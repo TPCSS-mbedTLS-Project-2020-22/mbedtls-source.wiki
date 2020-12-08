@@ -77,7 +77,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 64 | 386 | platform.c |  |  |  | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |  |  |  | 
-67 | 360 | pkcs12.c |  |  |  | 
+67 | 360 | pkcs12.c | X.509/Public Key | defines an archive file format for storing many cryptography objects as a single file. It is commonly used to bundle a private key with its X.509 certificate or to bundle all the members of a chain of trust | [tanmaysule](https://github.com/tanmaysule) | 
 68 | 358 | md2.c |  |  |  | 
 69 | 347 | ssl_cache.c |  |  |  | 
 70 | 341 | x509write_csr.c |  |  |  | 
