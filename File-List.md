@@ -89,7 +89,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 76 | 249 | ssl_cookie.c |  |  |  | 
 77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions and defines an API to communicate with cryptographic security tokens | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
-79 | 195 | arc4.c |  |  |  | 
+79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
 80 | 189 | hkdf.c |  |  |  | 
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
