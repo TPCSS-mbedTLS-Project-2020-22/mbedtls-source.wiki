@@ -86,7 +86,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 73 | 276 | entropy_poll.c | RNG - Optional | Contains custom entropy polling functions | [ashishkankal](http://github.com/ashishkankal) | 
 74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
 75 | 259 | psa_its_file.c |  |  |  | 
-76 | 249 | ssl_cookie.c |  |  |  | 
+76 | 249 | ssl_cookie.c | SSL/TLS | Provides function callbacks for Datagram Transport Layer Security which provides SSL over UDP instead of TCP by using some cookie mechanism to remember state as UDP is stateless. [Read More](https://security.stackexchange.com/questions/29172/what-changed-between-tls-and-dtls) | shashankatgit | [Link](https://tls.mbed.org/api/ssl__cookie_8h.html) |
 77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
 79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
