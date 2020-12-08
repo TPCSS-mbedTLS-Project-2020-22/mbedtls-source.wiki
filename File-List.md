@@ -26,7 +26,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
 14 | 1533 | pkparse.c | Public Key | Public Key layer for parsing key files and structures. Contains prespecified structures to parse objects (eg: public/private key) | [tanmaysule](https://github.com/tanmaysule) | 
 15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
-16 | 1484 | ecp_curves.c |  |  |  | 
+16 | 1484 | ecp_curves.c | Public Key |Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file contains curve-specific data and functions for implementation of Elliptic curves over GF(p). | amanc | 
 17 | 1135 | ecjpake.c |  |  |  | 
 18 | 1108 | camellia.c | Cipher | Implements [Camellia](https://en.wikipedia.org/wiki/Camellia_(cipher)) block cipher | goxul | 
 19 | 1073 | cmac.c | Encryption/Decryption | This file contains implementation of cipher based message authentication code | devarajuvinoda | 
