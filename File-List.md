@@ -102,7 +102,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 89 | 126 | psa_crypto_slot_management.h |  |  |  | 
 90 | 100 | ssl_invasive.h |  |  |  | 
 91 | 77 | psa_crypto_invasive.h |  |  |  | 
-92 | 53 | common.h |  |  |  | 
+92 | 53 | common.h |Common|Contains utility macros for internal use in the library |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 93 | 39 | psa_crypto_service_integration.h |  |  |  | 
 
 
