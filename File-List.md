@@ -90,7 +90,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
 79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
-80 | 189 | hkdf.c |  |  |  | 
+80 | 189 | hkdf.c | Hashing |HKDF is a simple key derivation function (KDF) based on a hash-based message authentication code (HMAC)  | AshishBokil[https://en.wikipedia.org/wiki/HKDF] | 
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
 83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
