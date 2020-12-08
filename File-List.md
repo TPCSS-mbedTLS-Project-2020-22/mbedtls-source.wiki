@@ -48,7 +48,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 35 | 729 | ecdh.c | SSL | Elliptic curve Diffie-Hellman key agreement protocol, contains functions related to key manipulation | [ashishkankal](http://github.com/ashishkankal) | 
 36 | 724 | entropy.c | RNG | Entropy is the used as a measure of randomness. There can be multiple sources of the entropy, entropy collector combines them all into one. This file contains functions related to that. | [ashishkankal](http://github.com/ashishkankal) | 
 37 | 690 | blowfish.c | Cipher | Blowfish is a symmetric-key cipher algorithm used for encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
-38 | 680 | net_sockets.c |  |  |  | 
+38 | 680 | net_sockets.c | TCP/IP or SSL/TLS. I am not sure |Provides a BSD-style sockets API abstraction for Mbed TLS i.e. uses the mbed tls ssl/tls functions to expose a BSD-style sockets API | shashankatgit | [Link](https://tls.mbed.org/api/net__sockets_8h.html) |
 39 | 674 | sha512.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (512 bit digest) | goxul | 
 40 | 635 | pk.c | X.509 | Contains function related to public key, operations it can perform, verification of signature, encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 41 | 623 | pkwrite.c |  |  |  | 
