@@ -30,7 +30,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 17 | 1135 | ecjpake.c |  |  |  | 
 18 | 1108 | camellia.c |  |  |  | 
 19 | 1073 | cmac.c |  |  |  | 
-20 | 1073 | aria.c |  |  |  | 
+20 | 1073 | aria.c | Cipher | Implements the [ARIA block cipher](https://en.wikipedia.org/wiki/ARIA_(cipher)) | goxul | 
 21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
 22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
 23 | 1057 | pk_wrap.c |  |  |  | 
