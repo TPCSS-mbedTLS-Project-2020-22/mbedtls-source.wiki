@@ -72,7 +72,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 59 | 464 | aesni.c | Cipher - Optional| For hardware acceleration of AES (Symm Enc) on Intel processors. This seems to be an optional functionality | shashankatgit | 
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c |  |  |  | 
-62 | 414 | pkcs5.c |  |  |  | 
+62 | 414 | pkcs5.c | Public Key | PKCS#5 functions. PKCS #5 is the Password-Based Cryptography Specification. (pkcs5 pbkdf2 hmac) | [tanmaysule](https://github.com/tanmaysule) | 
 63 | 408 | ssl_ticket.c |  |  |  | 
 64 | 386 | platform.c |  |  |  | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
