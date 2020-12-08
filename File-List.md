@@ -88,7 +88,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
 77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
-78 | 237 | havege.c |  |  |  | 
+78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
 79 | 195 | arc4.c |  |  |  | 
 80 | 189 | hkdf.c |  |  |  | 
 81 | 181 | threading.c |  |  |  | 
