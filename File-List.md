@@ -49,12 +49,12 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 36 | 724 | entropy.c | RNG | Entropy is the used as a measure of randomness. There can be multiple sources of the entropy, entropy collector combines them all into one. This file contains functions related to that. | [ashishkankal](http://github.com/ashishkankal) | 
 37 | 690 | blowfish.c | Cipher | Blowfish is a symmetric-key cipher algorithm used for encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 38 | 680 | net_sockets.c |  |  |  | 
-39 | 674 | sha512.c |  |  |  | 
+39 | 674 | sha512.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (512 bit digest) |  | 
 40 | 635 | pk.c | X.509 | Contains function related to public key, operations it can perform, verification of signature, encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 41 | 623 | pkwrite.c |  |  |  | 
 42 | 620 | hmac_drbg.c |  |  |  | 
-43 | 581 | sha256.c |  |  |  | 
-44 | 568 | sha1.c |  |  |  | 
+43 | 581 | sha256.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (256 bit digest) | Gokul | 
+44 | 568 | sha1.c | Hashing | Contains implementation of [SHA-1](https://en.wikipedia.org/wiki/SHA-1) |  | 
 45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
 46 | 557 | poly1305.c |  |  |  | 
 47 | 554 | ripemd160.c |  |  |  | 
