@@ -24,7 +24,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 11 | 2367 | ssl_ciphersuites.c |  |  |  | 
 12 | 2228 | aes.c | Cipher | This file contains AES definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
-14 | 1533 | pkparse.c |  |  |  | 
+14 | 1533 | pkparse.c | Public Key | Public Key layer for parsing key files and structures. Contains prespecified structures to parse file (eg: public/private key) | [tanmaysule](https://github.com/tanmaysule) | 
 15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
 16 | 1484 | ecp_curves.c |  |  |  | 
 17 | 1135 | ecjpake.c |  |  |  | 
