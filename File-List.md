@@ -26,7 +26,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
 14 | 1533 | pkparse.c | Public Key | Public Key layer for parsing key files and structures. Contains prespecified structures to parse objects (eg: public/private key) | [tanmaysule](https://github.com/tanmaysule) | 
 15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
-16 | 1484 | ecp_curves.c | Public Key |Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file contains curve-specific data and functions for implementation of Elliptic curves over GF(p). | amanc | 
+16 | 1484 | ecp_curves.c |  |  |  | 
 17 | 1135 | ecjpake.c |  |  |  | 
 18 | 1108 | camellia.c | Cipher | Implements [Camellia](https://en.wikipedia.org/wiki/Camellia_(cipher)) block cipher | goxul | 
 19 | 1073 | cmac.c | Encryption/Decryption | This file contains implementation of cipher based message authentication code | devarajuvinoda | 
@@ -71,7 +71,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 58 | 479 | md4.c | Hashing | Implements [MD4](https://en.wikipedia.org/wiki/MD4) hash function | goxul | 
 59 | 464 | aesni.c | Cipher - Optional| For hardware acceleration of AES (Symm Enc) on Intel processors. This seems to be an optional functionality | shashankatgit | 
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
-61 | 414 | x509_csr.c |  |  |  | 
+61 | 414 | x509_csr.c |X.509 public key infrastructure (X.509)|X.509 Certificate Signing Request (CSR) parsing | [gaurishg](https://github.com/gaurishg) | 
 62 | 414 | pkcs5.c | Public Key | PKCS#5 functions. PKCS #5 is the Password-Based Cryptography Specification. (pkcs5 pbkdf2 hmac) | [tanmaysule](https://github.com/tanmaysule) | 
 63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari] | 
 64 | 386 | platform.c | Common | Contains the definitions and functions of the Mbed TLS platform abstraction layer; the layer removes the need for the library to directly link to standard C library functions or operating system services, making the library easier to port and embed [More-details](https://tls.mbed.org/api/platform_8h.html#details) | [tanmaysule](https://github.com/tanmaysule) | 
