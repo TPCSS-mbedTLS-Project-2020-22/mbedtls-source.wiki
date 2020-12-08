@@ -78,7 +78,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |  |  |  | 
 67 | 360 | pkcs12.c |  |  |  | 
-68 | 358 | md2.c |  |  |  | 
+68 | 358 | md2.c | Hashing | Implements the [MD2](https://en.wikipedia.org/wiki/MD2_(hash_function)) hash function | goxul | 
 69 | 347 | ssl_cache.c |  |  |  | 
 70 | 341 | x509write_csr.c |  |  |  | 
 71 | 309 | psa_crypto_slot_management.c |  |  |  | 
