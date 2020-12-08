@@ -61,7 +61,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 48 | 547 | ccm.c | Cipher | Recommendation for Block Cipher modes of Operation for a symmetric key key block cipher algorithm, used to provide assurance of the confidentiality and the authenticity of computer data bby combining the techniques of the __Counter__ (CTR) mode and the Cipher Block Chaining-Message Authentication Code(CMC-MAC)algorithm | [Showkat](https://github.com/quarkgluons) | 
 49 | 544 | x509write_crt.c |X.509 public key infrastructure (X.509)|Implement X.509 certificate writing | [gaurishg](https://github.com/gaurishg) | 
 50 | 538 | chachapoly.c | Cipher | Chachapoly is an algorithm for Authenticated Encryption with Associated Data (AEAD) that can be used to encrypt and authenticate data. Seems to be a very specialized algo implementation file. | shashankatgit | [Link](https://tls.mbed.org/api/chachapoly_8h.html#details)| 
-51 | 530 | timing.c |  |  |  | 
+51 | 530 | timing.c | Common | Portable interface to timeouts and to the CPU cycle counter. Setting a CPU alarm, fetching elapsed cycles etc | shashankatgit | 
 52 | 509 | psa_crypto_storage.c |  |  |  | 
 53 | 493 | md5.c | Hashing | Implements [MD5](https://en.wikipedia.org/wiki/MD5) hash function| goxul | 
 54 | 486 | rsa_internal.c | Public Key  | This file contains RSA helper functions. These functions make it easy for designers of alternative RSA implementations to use them in their own code, as the functionality they provide will be necessary for most complete  implementations. End-users of Mbed TLS who are not providing their own alternative RSA implementations should not use these functions directly, and should instead use only the functions declared in rsa.h. | amanc | 
@@ -91,7 +91,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
 79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
 80 | 189 | hkdf.c | Hashing |HKDF is a simple key derivation function (KDF) based on a hash-based message authentication code (HMAC)  | AshishBokil | [HCDF-wiki](https://en.wikipedia.org/wiki/HKDF)
-81 | 181 | threading.c |SSL  |Ensures thread safety by implemneting global mutexes  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
+81 | 181 | threading.c | Common |Ensures thread safety by implemneting global mutexes  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 82 | 164 | padlock.c |Encryption/Decryption|Provides padlock ACE(Advanced Cryptographic Encryption)for faster harware encryp./decryp.  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
@@ -100,7 +100,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 87 | 164 | psa_crypto_core.h |  |  |  | 
 88 | 145 | psa_crypto_its.h |  |  |  | 
 89 | 126 | psa_crypto_slot_management.h |  |  |  | 
-90 | 100 | ssl_invasive.h |  |  |  | 
+90 | 100 | ssl_invasive.h | SSL/TLS | Interfaces for invasive testing. (Testing purposes only) | shashankatgit |
 91 | 77 | psa_crypto_invasive.h |  |  |  | 
 92 | 53 | common.h |Common|Contains utility macros for internal use in the library |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 93 | 39 | psa_crypto_service_integration.h |  |  |  | 
