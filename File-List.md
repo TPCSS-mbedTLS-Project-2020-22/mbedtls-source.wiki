@@ -68,7 +68,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 55 | 485 | pem.c |  |  |  | 
 56 | 481 | asn1parse.c |  |  |  | 
 57 | 480 | asn1write.c |  |  |  | 
-58 | 479 | md4.c |  |  |  | 
+58 | 479 | md4.c | Hashing | Implements [MD4](https://en.wikipedia.org/wiki/MD4) hash function | goxul | 
 59 | 464 | aesni.c | Cipher - Optional| For hardware acceleration of AES (Symm Enc) on Intel processors. This seems to be an optional functionality | shashankatgit | 
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
 61 | 414 | x509_csr.c |  |  |  | 
