@@ -26,7 +26,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
 14 | 1533 | pkparse.c | Public Key | Public Key layer for parsing key files and structures. Contains prespecified structures to parse objects (eg: public/private key) | [tanmaysule](https://github.com/tanmaysule) | 
 15 | 1519 | cipher.c | Cipher | Provides a common interface to all of the available cipher operations. | [pvimal816](http://github.com/pvimal816)  | 
-16 | 1484 | ecp_curves.c | Public Key | Elliptic-curve cryptography is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. This file contains curve-specific data and functions needed for implementation of Elliptic Curves over GF(P).  | amanc | 
+16 | 1484 | ecp_curves.c |  |  |  | 
 17 | 1135 | ecjpake.c |  |  |  | 
 18 | 1108 | camellia.c | Cipher | Implements [Camellia](https://en.wikipedia.org/wiki/Camellia_(cipher)) block cipher | goxul | 
 19 | 1073 | cmac.c | Encryption/Decryption | This file contains implementation of cipher based message authentication code | devarajuvinoda | 
@@ -93,7 +93,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 80 | 189 | hkdf.c |  |  |  | 
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
-83 | 133 | platform_util.c |  |  |  | 
+83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
 85 | 388 | psa_crypto_storage.h |  |  |  | 
 86 | 188 | psa_crypto_se.h |  |  |  | 
