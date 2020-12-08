@@ -77,7 +77,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 64 | 386 | platform.c | Common | Contains the definitions and functions of the Mbed TLS platform abstraction layer; the layer removes the need for the library to directly link to standard C library functions or operating system services, making the library easier to port and embed [More-details](https://tls.mbed.org/api/platform_8h.html#details) | [tanmaysule](https://github.com/tanmaysule) | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
 66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg](https://github.com/gaurighg)| 
-67 | 360 | pkcs12.c |  |  |  | 
+67 | 360 | pkcs12.c | Public Key/X.509 | PKCS #12 defines an archive file format for storing many cryptography objects as a single file. It is commonly used to bundle a private key with its X.509 certificate | [tanmaysule](https://github.com/tanmaysule) | 
 68 | 358 | md2.c |  |  |  | 
 69 | 347 | ssl_cache.c | SSL/TLS | Implements SSL Session Caching. SSL Session Caching is a concept/method to permit a closed SSL connection to be resumed for a fixed period of time to escape costly SSL handshake. [Read More](https://www.linuxminion.com/ssl-session-caching-in-apache-http-webserver/)| shashankatgit | [Link](https://tls.mbed.org/api/ssl__cache_8h.html) | 
 70 | 341 | x509write_csr.c | X.509 public key infrastructure (X.509)|Implement X.509 certificate signing request writing | [gaurishg](https://github.com/gaurishg) | 
