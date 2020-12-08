@@ -92,7 +92,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
 80 | 189 | hkdf.c | Hashing |HKDF is a simple key derivation function (KDF) based on a hash-based message authentication code (HMAC)  | AshishBokil | [HCDF-wiki](https://en.wikipedia.org/wiki/HKDF)
 81 | 181 | threading.c |SSL  |Ensures thread safety by implemneting global mutexes  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
-82 | 164 | padlock.c |  |  |  | 
+82 | 164 | padlock.c |Encryption/Decryption|Provides padlock ACE(Advanced Cryptographic Encryption)for faster harware encryp./decryp.  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
 85 | 388 | psa_crypto_storage.h |  |  |  | 
