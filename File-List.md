@@ -51,7 +51,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 38 | 680 | net_sockets.c | TCP/IP or SSL/TLS. I am not sure |Provides a BSD-style sockets API abstraction for Mbed TLS i.e. uses the mbed tls ssl/tls functions to expose a BSD-style sockets API | shashankatgit | [Link](https://tls.mbed.org/api/net__sockets_8h.html) |
 39 | 674 | sha512.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (512 bit digest) | goxul | 
 40 | 635 | pk.c | X.509 | Contains function related to public key, operations it can perform, verification of signature, encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
-41 | 623 | pkwrite.c |  |  |  | 
+41 | 623 | pkwrite.c | Public Key | Public Key layer for writing key files and structures for RSA/EC key | [tanmaysule](https://github.com/tanmaysule) | 
 42 | 620 | hmac_drbg.c |  |  |  | 
 43 | 581 | sha256.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (256 bit digest) | goxul | 
 44 | 568 | sha1.c | Hashing | SHA-1 (Secure Hash Algorithm 1) is a cryptographic hash function which takes an input and produces a 160-bit (20B) hash value known as a "message digest". The central function in this source file take a data block (stored in an input buffer) as input and produces the message digest as, output = SHA-1(input buffer). This file inclides multiple functions which perform various tasks like allocating an SHA-1 context (a defined structure), cloning the context, updating the context or freeing it. It also includes a routine which performs the SHA-1 checksum calculation of a buffer.  | amanc | 
