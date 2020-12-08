@@ -41,7 +41,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 28 | 848 | version_features.c | Common/Internal Use(Optional) | Checks if a feature is enabled for a particular feature | [ashishkankal](http://github.com/ashishkankal)  | 
 29 | 810 | ctr_drbg.c | RNG | Contains functions for generating random numbers interacts with AES sub module | [ashishkankal](http://github.com/ashishkankal) | 
 30 | 768 | x509_crl.c | X.509 | X.509 certificate revocation list parsing | [pvimal816](http://github.com/pvimal816)  | 
-31 | 767 | oid.c |  |  |  | 
+31 | 767 | oid.c |X.509|Generates OIDs(object identifiers) for various object types and stores them together in a database|[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 32 | 750 | nist_kw.c | Cipher | Key wrapping encryption algorithm | [ashishkankal](http://github.com/ashishkankal) | 
 33 | 744 | memory_buffer_alloc.c | Common | Contains thread safe memory allocator and de-allocator functions | [ashishkankal](http://github.com/ashishkankal)| 
 34 | 735 | dhm.c | Protocol - Key Exchange  | Key exchange is done while initiating a secure session. may need bignum support | alvg | 
