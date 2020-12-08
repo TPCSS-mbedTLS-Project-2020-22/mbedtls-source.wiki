@@ -34,7 +34,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 21 | 1067 | x509.c | X.509 | X.509 generic defines and structures | [pvimal816](http://github.com/pvimal816)  | 
 22 | 1058 | des.c | Cipher | Provides DES Block Cipher Implementation | shashankatgit | 
 23 | 1057 | pk_wrap.c |  |  |  | 
-24 | 1015 | gcm.c | Encryption/Decryption |This file contains implementation of Galois counter mode(GCM) of operation. There are functions written to perform authenticated encryption and authenticated decryption.| devarajuvinoda | 
+24 | 1015 | gcm.c |  |This file contains implementation of Galois counter mode(GCM) of operation. There are functions written to perform authenticated encryption and authenticated decryption.| devarajuvinoda | 
 25 | 1002 | ecdsa.c | Cipher | This file contains ECDSA definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 26 | 978 | error.c | Common | Contains all the error strings, and a switch statement which throws the error based on an error code | [ashishkankal](http://github.com/ashishkankal) | 
 27 | 890 | md.c | Hashing | This file contains the generic message-digest wrapper | [pvimal816](http://github.com/pvimal816)  | 
@@ -84,7 +84,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) |
 71 | 309 | psa_crypto_slot_management.c |  |  |  | 
 72 | 287 | base64.c | Common | Provides Base64 encoding/decoding of data. Will be used to serialize keys and certificate data. | shashankatgit | 
 73 | 276 | entropy_poll.c | RNG - Optional | Contains custom entropy polling functions | [ashishkankal](http://github.com/ashishkankal) | 
-74 | 271 | xtea.c |  |  |  | 
+74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
 77 | 238 | pkcs11.c |  |  |  | 
