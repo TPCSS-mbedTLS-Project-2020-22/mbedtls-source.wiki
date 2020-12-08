@@ -57,7 +57,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 44 | 568 | sha1.c | Hashing | Contains implementation of [SHA-1](https://en.wikipedia.org/wiki/SHA-1) | goxul | 
 45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
 46 | 557 | poly1305.c |  |  |  | 
-47 | 554 | ripemd160.c | Hashing | Contains implementation of [RIPEMD](https://en.wikipedia.org/wiki/RIPEMD) family of hash functions - in particular RIPEMD-160 |  | 
+47 | 554 | ripemd160.c |  |  |  | 
 48 | 547 | ccm.c | Cipher | Recommendation for Block Cipher modes of Operation for a symmetric key key block cipher algorithm, used to provide assurance of the confidentiality and the authenticity of computer data bby combining the techniques of the __Counter__ (CTR) mode and the Cipher Block Chaining-Message Authentication Code(CMC-MAC)algorithm | [Showkat](https://github.com/quarkgluons) | 
 49 | 544 | x509write_crt.c |  |  |  | 
 50 | 538 | chachapoly.c | --under processing-- | --- | shashankatgit | 
@@ -76,8 +76,8 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 63 | 408 | ssl_ticket.c |  |  |  | 
 64 | 386 | platform.c |  |  |  | 
 65 | 383 | psa_crypto_se.c |  |  |  | 
-66 | 374 | x509_create.c |  |  |  | 
-67 | 360 | pkcs12.c | X.509/Public Key | defines an archive file format for storing many cryptography objects as a single file. It is commonly used to bundle a private key with its X.509 certificate or to bundle all the members of a chain of trust | [tanmaysule](https://github.com/tanmaysule) | 
+66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs|  | 
+67 | 360 | pkcs12.c |  |  |  | 
 68 | 358 | md2.c |  |  |  | 
 69 | 347 | ssl_cache.c |  |  |  | 
 70 | 341 | x509write_csr.c |  |  |  | 
@@ -87,9 +87,9 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
 75 | 259 | psa_its_file.c |  |  |  | 
 76 | 249 | ssl_cookie.c |  |  |  | 
-77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions and defines an API to communicate with cryptographic security tokens | [tanmaysule](https://github.com/tanmaysule)  | 
+77 | 238 | pkcs11.c | Public Key | Wrapper file for Public-Key Cryptography Standards#11. Implements functions of pkcs#11 | [tanmaysule](https://github.com/tanmaysule)  | 
 78 | 237 | havege.c | RNG [Not sure] | User level software to generate random number - [link](https://www.irisa.fr/caps/projects/hipsor/) |goxul | 
-79 | 195 | arc4.c | Cipher | Implements the [ARCFOUR](https://en.wikipedia.org/wiki/RC4) stream cipher | goxul | 
+79 | 195 | arc4.c |  |  |  | 
 80 | 189 | hkdf.c |  |  |  | 
 81 | 181 | threading.c |  |  |  | 
 82 | 164 | padlock.c |  |  |  | 
