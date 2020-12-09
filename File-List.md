@@ -52,7 +52,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 39 | 674 | sha512.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (512 bit digest) | goxul | 
 40 | 635 | pk.c | X.509 | Contains function related to public key, operations it can perform, verification of signature, encryption and decryption | [ashishkankal](http://github.com/ashishkankal) | 
 41 | 623 | pkwrite.c | Public Key | Public Key layer for writing key files and structures for RSA/EC key | [tanmaysule](https://github.com/tanmaysule) | 
-42 | 620 | hmac_drbg.c |  |  |  | 
+42 | 620 | hmac_drbg.c | RNG/ Hash | Hashing algorithm, contains entropy  and internal functions related to the algorithm | [ashishkankal](http://github.com/ashishkankal) | 
 43 | 581 | sha256.c | Hashing | Contains implementation of [SHA-2](https://en.wikipedia.org/wiki/SHA-2) family of hash functions (256 bit digest) | goxul | 
 44 | 568 | sha1.c | Hashing | SHA-1 is a cryptographic hash function which takes an input and produces a hash value known as a "message digest". The central function in this source file take a data block (stored in an input buffer) as input and produces the message digest as, output = SHA-1(input buffer).  | amanc | 
 45 | 568 | chacha20.c | Cipher | Implementation of ChaCha20 Stream Cipher| shashankatgit | 
