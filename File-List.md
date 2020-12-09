@@ -113,5 +113,29 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 
 
 
+## Notes about PSA crypto
+the psa_*  files are missing from the  https://tls.mbed.org/api/files.html  page.
+---
+https://tls.mbed.org/tech-updates/blog/working-towards-mbed-tls-3     
+Working towards Mbed TLS 3.0 
+Last updated: May 2, 2019
+ 
+Impacts on Mbed TLS
+Mbed TLS will be split into two projects:
 
+The Mbed TLS library itself, dedicated to provide the network security layer, including X.509 support
+The Mbed Crypto library project, dedicated to support the PSA Crypto API and provide support for pluggable device drivers for crypto hardware and architecture-specific implementations.
+The split will be effective with the Mbed TLS 3.0 release, expected in June 2019.
+
+---
+
+some extra info about PSA https://www.electronicdesign.com/industrial-automation/article/21805760/arms-platform-security-architecture-targets-cortexm
+
+google for "PSA_ITS_API_VERSION_MAJOR"  will give more info about PSA crypto project
+
+https://armkeil.blob.core.windows.net/developer/Files/pdf/PlatformSecurityArchitecture/Implement/IHI0087-PSA_Storage_API-1.0.0.pdf
+
+---
+
+PSA ITS  API ==  "PSA Internal Trusted Storage" API
 
