@@ -103,8 +103,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
 85 | 388 | psa_crypto_storage.h | psa-crytpo | key storage to persistent memory,  crypto transaction data definition | alvg | 
 86 | 188 | psa_crypto_se.h | psa-crypto | TODO | alvg | 
-87 | 164 | psa_crypto_core.h | psa-crypto | PSA crypto core internal interfaces
--- small file having internal psa module functions for locks etc | alvg | 
+87 | 164 | psa_crypto_core.h | psa-crypto | PSA crypto core internal interfaces -- small file having internal psa module functions for locks etc | alvg | 
 88 | 145 | psa_crypto_its.h | psa-crypto | TODO | alvg | 
 89 | 126 | psa_crypto_slot_management.h |  |  |  | 
 90 | 100 | ssl_invasive.h | SSL/TLS | Interfaces for invasive testing. (Testing purposes only) | shashankatgit |
