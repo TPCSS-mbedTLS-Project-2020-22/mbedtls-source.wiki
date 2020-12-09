@@ -26,7 +26,8 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 7 | 3399 | x509_crt.c |X.509 public key infrastructure (X.509)|Implements X.509 certificates parsing and verification | gaurishg | 
 8 | 3010 | bignum.c |Common/Helper| Provides math operations over MPIs(Multi Precision Integers like BigIntegers in java). Can be used in implementing enc/dec algos like RSA etc| shashankatgit | 
 9 | 2759 | rsa.c | Cipher | This file provides an API for the RSA public-key cryptosystem. | [pvimal816](http://github.com/pvimal816)  | 
-10 | 2406 | cipher_wrap.c |  |  |  | 
+10 | 2406 | cipher_wrap.c |crypto  | brief Generic cipher wrapper(key encrypting ) for mbed TLS
+  | AshishBokil | 
 11 | 2367 | ssl_ciphersuites.c | SSL/TLS | Provides a variety of cipher suits to secure SSL/TLS connections. Uses all kinds of cipher files (symmetric enc) and asymmetric encryption files underneath it. [Read More on Cipher Suites](https://www.thesslstore.com/blog/cipher-suites-algorithms-security-settings/) | shashankatgit | [Link](https://tls.mbed.org/api/ssl__ciphersuites_8h.html) |
 12 | 2228 | aes.c | Cipher | This file contains AES definitions and functions | [pvimal816](http://github.com/pvimal816)  | 
 13 | 1746 | certs.c | X.509/Internal Use | Sample certificates and DHM parameters for testing | [pvimal816](http://github.com/pvimal816)  | 
