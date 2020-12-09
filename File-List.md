@@ -9,10 +9,16 @@
 6. Public Key cryptography (PK)
 7. X.509 public key infrastructure (X.509)
 
+
+Other.
+8. PSA-crypto  -- need to figure out if this is an integral part of mbed-TLS
+  (PSA crypto layer on top of Mbed TLS crypto)
+
+
 S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | Dependency Graph |
 -----|---------------| --------- | ----------------| ------- |------------------------|-----|
 1 | 7579 | ssl_tls.c |  |  |  | 
-2 | 6177 | psa_crypto.c |  |  |  | 
+2 | 6177 | psa_crypto.c | psa-crypto | PSA crypto layer on top of Mbed TLS crypto | alvg | 
 3 | 5946 | ssl_msg.c | SSL/TLS | This file contains generic SSL/TLS messaging layer functions (record layer + retransmission state machine). | amanc | 
 4 | 4573 | ssl_srv.c | SSl/TLS | This file contains SSLv3/TLSv1 server-side functions. | amanc | 
 5 | 4285 | ssl_cli.c | SSL/TLS | Provides SSL/TLS Client functionalities. Provides functions to connect to an SSL server (write requests ) and parse the SSL responses from server. Not in documentation. Had to read from config.h | shashankatgit | - |
@@ -66,8 +72,8 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 53 | 493 | md5.c | Hashing | Implements [MD5](https://en.wikipedia.org/wiki/MD5) hash function| goxul | 
 54 | 486 | rsa_internal.c | Public Key  | This file contains RSA helper functions. These functions make it easy for designers of alternative RSA implementations to use them in their own code, as the functionality they provide will be necessary for most complete  implementations. End-users of Mbed TLS who are not providing their own alternative RSA implementations should not use these functions directly, and should instead use only the functions declared in rsa.h. | amanc | 
 55 | 485 | pem.c |X.509 Certificates |Implements Pem(Privacy Enhanced Mail)context setup,decodes pem data and defines the pem error codes  | [Darshikatiwari](https://github.com/Darshikatiwari) |
-56 | 481 | asn1parse.c |  |  |  | 
-57 | 480 | asn1write.c |  |  |  | 
+56 | 481 | asn1parse.c | ASN-format | asn1 parser -- looks like only DER encoding is handled | alvg | 
+57 | 480 | asn1write.c | ASN-format | asn1 format writer | alvg | 
 58 | 479 | md4.c | Hashing | Implements [MD4](https://en.wikipedia.org/wiki/MD4) hash function | goxul | 
 59 | 464 | aesni.c | Cipher - Optional| For hardware acceleration of AES (Symm Enc) on Intel processors. This seems to be an optional functionality | shashankatgit | 
 60 | 433 | debug.c |Common/Internal Use |Contains functions for printing debug messages & setting debug levels. For internal use within library.  | shashankatgit | 
@@ -96,15 +102,16 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
 85 | 388 | psa_crypto_storage.h |  |  |  | 
-86 | 188 | psa_crypto_se.h |  |  |  | 
-87 | 164 | psa_crypto_core.h |  |  |  | 
-88 | 145 | psa_crypto_its.h |  |  |  | 
+86 | 188 | psa_crypto_se.h | psa-crypto | TODO | alvg | 
+87 | 164 | psa_crypto_core.h | psa-crypto | PSA crypto core internal interfaces
+-- small file having internal psa module functions for locks etc | alvg | 
+88 | 145 | psa_crypto_its.h | psa-crypto | TODO | alvg | 
 89 | 126 | psa_crypto_slot_management.h |  |  |  | 
 90 | 100 | ssl_invasive.h | SSL/TLS | Interfaces for invasive testing. (Testing purposes only) | shashankatgit |
-91 | 77 | psa_crypto_invasive.h |  |  |  | 
+91 | 77 | psa_crypto_invasive.h | psa-crypto/INTERNAL | these functions MUST not be available to clients. only for internal testing. currently only one API related to entropy. | alvg | 
 92 | 53 | common.h |Common|Contains utility macros for internal use in the library |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 93 | 39 | psa_crypto_service_integration.h |  |  |  | 
-
+94 | psa_crypto_slot_management.c | psa-crypto | PSA key slot reservation, initialization, slot management | alvg
 
 
 
