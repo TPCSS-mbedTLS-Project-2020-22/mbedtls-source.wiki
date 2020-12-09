@@ -68,7 +68,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 49 | 544 | x509write_crt.c |X.509 public key infrastructure (X.509)|Implement X.509 certificate writing | [gaurishg](https://github.com/gaurishg) | 
 50 | 538 | chachapoly.c | Cipher | Chachapoly is an algorithm for Authenticated Encryption with Associated Data (AEAD) that can be used to encrypt and authenticate data. Seems to be a very specialized algo implementation file. | shashankatgit | [Link](https://tls.mbed.org/api/chachapoly_8h.html#details)| 
 51 | 530 | timing.c | Common | Portable interface to timeouts and to the CPU cycle counter. Setting a CPU alarm, fetching elapsed cycles etc | shashankatgit | 
-52 | 509 | psa_crypto_storage.c |  |  |  | 
+52 | 509 | psa_crypto_storage.c | psa-crypto | PSA persistent key storage | alvg | 
 53 | 493 | md5.c | Hashing | Implements [MD5](https://en.wikipedia.org/wiki/MD5) hash function| goxul | 
 54 | 486 | rsa_internal.c | Public Key  | This file contains RSA helper functions. These functions make it easy for designers of alternative RSA implementations to use them in their own code, as the functionality they provide will be necessary for most complete  implementations. End-users of Mbed TLS who are not providing their own alternative RSA implementations should not use these functions directly, and should instead use only the functions declared in rsa.h. | amanc | 
 55 | 485 | pem.c |X.509 Certificates |Implements Pem(Privacy Enhanced Mail)context setup,decodes pem data and defines the pem error codes  | [Darshikatiwari](https://github.com/Darshikatiwari) |
@@ -81,13 +81,13 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 62 | 414 | pkcs5.c | Public Key | PKCS#5 functions. PKCS #5 is the Password-Based Cryptography Specification. (pkcs5 pbkdf2 hmac) | [tanmaysule](https://github.com/tanmaysule) | 
 63 | 408 | ssl_ticket.c | SSL |Implementation of various server ticket callbacks like ticket write,ticket parse etc.  | [darshikatiwari](https://github.com/Darshikatiwari) | 
 64 | 386 | platform.c | Common | Contains the definitions and functions of the Mbed TLS platform abstraction layer; the layer removes the need for the library to directly link to standard C library functions or operating system services, making the library easier to port and embed [More-details](https://tls.mbed.org/api/platform_8h.html#details) | [tanmaysule](https://github.com/tanmaysule) | 
-65 | 383 | psa_crypto_se.c |  |  |  | 
+65 | 383 | psa_crypto_se.c | psa-crypto | TODO | alvg | 
 66 | 374 | x509_create.c |X.509 public key infrastructure (X.509)  | Contains base functions for creating X.509 certificates and CSRs| [gaurishg](https://github.com/gaurighg)| 
 67 | 360 | pkcs12.c | Public Key | PKCS #12 defines an archive file format for storing many cryptography objects as a single file. It is commonly used to bundle a private key with its X.509 certificate | [tanmaysule](https://github.com/tanmaysule) | 
 68 | 358 | md2.c | Hash | Contains md 2 hash function implementation | [ashishkankal](http://github.com/ashishkankal) | 
 69 | 347 | ssl_cache.c | SSL/TLS | Implements SSL Session Caching. SSL Session Caching is a concept/method to permit a closed SSL connection to be resumed for a fixed period of time to escape costly SSL handshake. [Read More](https://www.linuxminion.com/ssl-session-caching-in-apache-http-webserver/)| shashankatgit | [Link](https://tls.mbed.org/api/ssl__cache_8h.html) | 
 70 | 341 | x509write_csr.c | X.509 public key infrastructure (X.509)|Implement X.509 certificate signing request writing | [gaurishg](https://github.com/gaurishg) | 
-71 | 309 | psa_crypto_slot_management.c |  |  |  | 
+71 | 309 | psa_crypto_slot_management.c | psa-crypto | PSA key slot reservation, initialization, slot management | alvg
 72 | 287 | base64.c | Common | Provides Base64 encoding/decoding of data. Will be used to serialize keys and certificate data. | shashankatgit | 
 73 | 276 | entropy_poll.c | RNG - Optional | Contains custom entropy polling functions | [ashishkankal](http://github.com/ashishkankal) | 
 74 | 271 | xtea.c | Encryption/Decryption | This file contains implementation of 32 bit extended tiny encryption algorithm | devarajuvinoda | 
@@ -101,7 +101,7 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 82 | 164 | padlock.c |Encryption/Decryption|Provides padlock ACE(Advanced Cryptographic Encryption)for faster harware encryp./decryp.  |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
 83 | 133 | platform_util.c | Common | Common and shared functions used by multiple modules in the Mbed TLS library | [tanmaysule](https://github.com/tanmaysule) | [Link](https://tls.mbed.org/api/platform__util_8h.html)
 84 | 44 | version.c | Common/Internal Use | Contains util function to get the mbedTLS version number | [ashishkankal](http://github.com/ashishkankal) | 
-85 | 388 | psa_crypto_storage.h |  |  |  | 
+85 | 388 | psa_crypto_storage.h | psa-crytpo | key storage to persistent memory,  crypto transaction data definition | alvg | 
 86 | 188 | psa_crypto_se.h | psa-crypto | TODO | alvg | 
 87 | 164 | psa_crypto_core.h | psa-crypto | PSA crypto core internal interfaces
 -- small file having internal psa module functions for locks etc | alvg | 
@@ -110,8 +110,8 @@ S No |#LOC | File Name | Module/Category | Remarks | Remarks By (github id) | De
 90 | 100 | ssl_invasive.h | SSL/TLS | Interfaces for invasive testing. (Testing purposes only) | shashankatgit |
 91 | 77 | psa_crypto_invasive.h | psa-crypto/INTERNAL | these functions MUST not be available to clients. only for internal testing. currently only one API related to entropy. | alvg | 
 92 | 53 | common.h |Common|Contains utility macros for internal use in the library |[Darshikatiwari](https://github.com/Darshikatiwari)  | 
-93 | 39 | psa_crypto_service_integration.h |  |  |  | 
-94 | psa_crypto_slot_management.c | psa-crypto | PSA key slot reservation, initialization, slot management | alvg
+93 | 39 | psa_crypto_service_integration.h | psa-crypto |  |  | 
+
 
 
 
