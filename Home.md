@@ -5,7 +5,7 @@ Source Code for the original mbedtls written in C : [Link](https://github.com/AR
 ### Index
 1. [File List](https://github.com/TPCSS-mbedTLS-Project-2020-22/source/wiki/File-List)
 2. [Resources On Source Documentation](https://github.com/TPCSS-mbedTLS-Project-2020-22/source/wiki/Resources-On-Source-Documentation)
-3. [Folder Structure](https://github.com/TPCSS-mbedTLS-Project-2020-22/source/wiki/Folder-Structure)
+3. [Project Structure](https://github.com/TPCSS-mbedTLS-Project-2020-22/source/wiki/Project-Structure)
 
 
 ### General Links
