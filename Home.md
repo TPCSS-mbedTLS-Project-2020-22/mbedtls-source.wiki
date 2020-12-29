@@ -1,5 +1,3 @@
-# **Home**
-
 Source Code for the original mbedtls written in C : [Link](https://github.com/ARMmbed/mbedtls/tree/v2.24.0)
 
 ### Index
